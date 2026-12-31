@@ -55,6 +55,3 @@ Dieses Projekt ist unter der MIT-Lizenz verfügbar.
 
 ---
 ENDE
-
-iel Erfolg beim ersten Upload! Wenn du Fragen zu den Befehlen hast, frag mich einfach! 😊
-   
